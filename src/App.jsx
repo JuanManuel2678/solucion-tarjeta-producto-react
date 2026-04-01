@@ -29,7 +29,7 @@ function App() {
             </article>
 
             <button>
-              <img src="/public/shoping.svg" alt="Shopping Cart Icon" />
+              <img src="shoping.svg" alt="Shopping Cart Icon" />
               Add to Cart
             </button>
           </section>
